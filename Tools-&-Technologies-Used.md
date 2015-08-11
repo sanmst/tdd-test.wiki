@@ -1,0 +1,4 @@
+- IntelliJ IDEA 14.1
+- JUnit 4.12
+- Java 7
+- Maven 3.3.3
