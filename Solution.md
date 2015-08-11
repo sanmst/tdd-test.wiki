@@ -1,6 +1,6 @@
 The project is tagged in Github with following set of requirements covered in each tag:
 
-1.0
+[1.0](https://github.com/sanmst/tdd-test/tree/1.0_(Requirement_1))
 
 Requirement 1:
  * Create a simple String calculator with a method int Add(string numbers)
@@ -10,7 +10,7 @@ Requirement 1:
 
 ***
 
-1.1
+1.1(https://github.com/sanmst/tdd-test/tree/1.1_Refactoring_and_Newline_Delimiter)
 Requirement 2:
  * Allow the Add method to handle an unknown amount of numbers
  * Allow the Add method to handle new lines between numbers (instead of commas).
@@ -19,7 +19,7 @@ Requirement 2:
 
 ***
 
-1.2
+1.2(https://github.com/sanmst/tdd-test/tree/1.2_Refactoring_and_Allowing_the_input_Strings_to_contain_delimiter)
 Requirement 3:
  * Support different delimiters
  * to change a delimiter, the beginning of the string will contain a separate line that looks like this:   “//[delimiter]\n[numbers…]” for example “//;\n1;2” should return three where the default delimiter is ‘;’ .
@@ -31,7 +31,7 @@ Requirement 3:
 
 ***
 
-1.3
+1.3 (https://github.com/sanmst/tdd-test/tree/1.3_Complete_Requirements_Coverage)
 
 Requirement 4:
  * Calling Add with a negative number will throw an exception “negatives not allowed” - and the negative that was passed.if there are multiple negatives, show all of them in the exception message
