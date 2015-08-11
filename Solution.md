@@ -11,6 +11,7 @@ Requirement 1:
 ***
 
 [1.1](https://github.com/sanmst/tdd-test/tree/1.1_Refactoring_and_Newline_Delimiter)
+
 Requirement 2:
  * Allow the Add method to handle an unknown amount of numbers
  * Allow the Add method to handle new lines between numbers (instead of commas).
@@ -20,6 +21,7 @@ Requirement 2:
 ***
 
 [1.2](https://github.com/sanmst/tdd-test/tree/1.2_Refactoring_and_Allowing_the_input_Strings_to_contain_delimiter)
+
 Requirement 3:
  * Support different delimiters
  * to change a delimiter, the beginning of the string will contain a separate line that looks like this:   “//[delimiter]\n[numbers…]” for example “//;\n1;2” should return three where the default delimiter is ‘;’ .
